@@ -1,0 +1,54 @@
+body {
+    font-family: 'Inter', sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    grid-template-rows: auto 1fr;
+    height: 100vh;
+    background-color: #FFFCF2;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Libre Baskerville', serif;
+}
+
+.sidebar {
+    grid-column: 1;
+    grid-row: 1 / -1;
+    background-color: #252422;
+    color: #FFFCF2;
+    padding: 0.5rem 1rem;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+}
+
+.logo-img {
+    max-width: 52px;
+    height: auto;
+}
+
+.logo {
+    font-size: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #FFFCF2;
+    margin-bottom: 0;
+}
+
+.logo-description {
+    text-align: center;
+    font-size: 1.1rem;
+    color: #FFFCF2;
+    margin-top: 0;
+}
+
+main {
+    grid-column: 2;
+    grid-row: 2;
+    padding: 2rem;
+    overflow-y: auto;
+}
